@@ -1,0 +1,584 @@
+{
+  "seo": {
+    "home": {
+      "title": "CVForge - Constructeur de CV Professionnel avec IA",
+      "description": "Créez des CV professionnels avec l'assistance de l'IA. Construisez, personnalisez et optimisez votre CV pour toute candidature avec le puissant constructeur de CV de CVForge.",
+      "keywords": "constructeur de CV, créateur de CV, CV professionnel, candidature d'emploi, outils de carrière, CV IA, modèles de CV, templates CV"
+    },
+    "contact": {
+      "title": "Contactez-nous - CVForge",
+      "description": "Entrez en contact avec l'équipe CVForge. Nous sommes là pour vous aider avec vos besoins de création de CV et répondre à toutes vos questions.",
+      "keywords": "contact, support, aide, équipe CVForge, service client"
+    },
+    "privacy": {
+      "title": "Politique de Confidentialité - CVForge",
+      "description": "Découvrez comment CVForge protège vos informations personnelles et la confidentialité des données lors de l'utilisation de notre plateforme de création de CV.",
+      "keywords": "politique de confidentialité, protection des données, informations personnelles, RGPD, droits de confidentialité"
+    },
+    "terms": {
+      "title": "Conditions d'Utilisation - CVForge",
+      "description": "Lisez les conditions d'utilisation et l'accord utilisateur de CVForge pour notre plateforme de création de CV professionnel.",
+      "keywords": "conditions d'utilisation, accord utilisateur, termes légaux, conditions d'usage"
+    }
+  },
+  "common": {
+    "loading": "Chargement...",
+    "submit": "Soumettre",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "export": "Exporter",
+    "import": "Importer",
+    "download": "Télécharger",
+    "upload": "Téléverser",
+    "copy": "Copier",
+    "share": "Partager",
+    "print": "Imprimer",
+    "email": "Email",
+    "phone": "Téléphone",
+    "address": "Adresse",
+    "name": "Nom",
+    "message": "Message",
+    "success": "Succès",
+    "logout": "Déconnexion",
+    "error": "Erreur",
+    "warning": "Avertissement",
+    "info": "Info",
+    "total": "Total"
+  },
+  "nav": {
+    "brand": "CVForge",
+    "features": "Fonctionnalités",
+    "howItWorks": "Comment ça marche",
+    "pricing": "Tarifs",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "login": "Connexion",
+    "dashboard": "Tableau de bord",
+    "getEarlyAccess": "Accès Anticipé",
+    "mobileMenu": {
+      "toggle": "Basculer le menu mobile"
+    }
+  },
+
+  "theme": {
+    "toggle": "Basculer le thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système"
+  },
+
+  "dashboard": {
+    "title": "Tableau de bord",
+    "subtitle": "Gérez vos CV et documents de carrière",
+    "createNew": "Créer un nouveau CV",
+    "createNewDescription": "Commencez à créer votre CV professionnel",
+    "recentCvs": "CV récents",
+    "lastModified": "Dernière modification",
+    "edit": "Modifier",
+    "createFirst": "Créez votre premier CV",
+    "stats": {
+      "totalCvs": "Total des CV",
+      "drafts": "Brouillons",
+      "published": "Publiés"
+    },
+    "actions": {
+      "edit": "Modifier"
+    },
+    "quickActions": {
+      "createResume": "Créer un CV",
+      "createResumeDesc": "Construire un nouveau CV à partir de zéro",
+      "adaptToJob": "Adapter à l'emploi",
+      "adaptToJobDesc": "Adaptez votre CV à un emploi spécifique",
+      "manageProfile": "Gérer le profil",
+      "manageProfileDesc": "Mettre à jour vos informations personnelles"
+    },
+    "status": {
+      "draft": "Brouillon",
+      "published": "Publié"
+    },
+    "noCvs": {
+      "title": "Aucun CV pour le moment",
+      "description": "Commencez par créer votre premier CV"
+    }
+  },
+  "language": {
+    "switch": "Changer la langue",
+    "en": "English",
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "hero": {
+    "title": "Créez des CV Professionnels avec",
+    "titleHighlight": "la Précision de l'IA",
+    "subtitle": "Créez des CV époustouflants qui vous font embaucher. Notre plateforme alimentée par l'IA vous aide à créer, personnaliser et optimiser votre CV pour toute opportunité d'emploi.",
+    "tryBuilder": "Essayer le Constructeur",
+    "getEarlyAccess": "Accès Anticipé"
+  },
+  "services": {
+    "title": "Tout ce dont vous avez besoin pour",
+    "titleHighlight": "Réussir",
+    "subtitle": "Des outils complets pour créer, personnaliser et optimiser votre CV pour toute opportunité.",
+    "manualBuilder": {
+      "title": "Constructeur Manuel",
+      "description": "Créez votre CV à partir de zéro avec notre constructeur intuitif par glisser-déposer."
+    },
+    "aiGenerate": {
+      "title": "Générer avec l'IA",
+      "description": "Laissez l'IA créer votre CV basé sur votre expérience et votre rôle cible."
+    },
+    "onboarding": {
+      "title": "Intégration Intelligente",
+      "description": "Processus de configuration rapide pour recueillir vos détails et préférences."
+    },
+    "adaptJob": {
+      "title": "Adapter à l'URL d'Emploi",
+      "description": "Collez n'importe quelle URL d'offre d'emploi et obtenez des suggestions de CV personnalisées."
+    },
+    "regionFormat": {
+      "title": "Adaptateurs Région/Format",
+      "description": "Personnalisez votre CV pour différents pays et industries."
+    },
+    "dashboard": {
+      "title": "Tableau de Bord",
+      "description": "Gérez tous vos CV, suivez les candidatures et les analyses."
+    }
+  },
+  "howItWorks": {
+    "title": "Comment ça",
+    "titleHighlight": "Marche",
+    "subtitle": "Passez de zéro à embauché en trois étapes simples.",
+    "step1": {
+      "title": "Inscription & Intégration",
+      "description": "Créez votre compte et parlez-nous de votre expérience et objectifs de carrière.",
+      "number": "01"
+    },
+    "step2": {
+      "title": "Construire & Personnaliser",
+      "description": "Utilisez notre constructeur alimenté par l'IA ou des outils manuels pour créer votre CV parfait.",
+      "number": "02"
+    },
+    "step3": {
+      "title": "Exporter & Postuler",
+      "description": "Téléchargez votre CV compatible ATS et commencez à décrocher des entretiens.",
+      "number": "03"
+    }
+  },
+  "waitlist": {
+    "title": "Prêt à",
+    "titleHighlight": "Commencer",
+    "subtitle": "Rejoignez des milliers de professionnels qui utilisent déjà CVForge pour créer des CV époustouflants. Soyez le premier à accéder à notre constructeur de CV alimenté par l'IA."
+  },
+  "testimonials": {
+    "title": "Aimé par les",
+    "titleHighlight": "Professionnels",
+    "subtitle": "Rejoignez des milliers de professionnels qui ont transformé leur carrière avec CVForge.",
+    "testimonial1": {
+      "name": "Sarah Chen",
+      "role": "Ingénieure Logiciel",
+      "company": "Google",
+      "content": "CVForge m'a aidée à décrocher mon emploi de rêve chez Google. Les suggestions de l'IA étaient parfaites et l'optimisation ATS fonctionne vraiment !"
+    },
+    "testimonial2": {
+      "name": "Marcus Johnson",
+      "role": "Chef de Produit",
+      "company": "Microsoft",
+      "content": "La fonctionnalité d'adaptation d'URL d'emploi est incroyable. Je pouvais adapter mon CV pour chaque candidature en quelques minutes."
+    },
+    "testimonial3": {
+      "name": "Emily Rodriguez",
+      "role": "Designer UX",
+      "company": "Airbnb",
+      "content": "Beaux modèles et interface intuitive. Enfin, un constructeur de CV qui comprend le design !"
+    }
+  },
+  "pricing": {
+    "title": "Choisissez Votre",
+    "titleHighlight": "Plan",
+    "subtitle": "Choisissez le plan qui correspond à vos objectifs de carrière. Commencez gratuitement, mettez à niveau quand vous avez besoin de plus.",
+    "mostPopular": "Le Plus Populaire",
+    "earlyAccess": {
+      "name": "Accès Anticipé",
+      "price": "Gratuit",
+      "period": "pendant la bêta",
+      "description": "Accès complet pour les tests avant le lancement officiel",
+      "cta": "Rejoindre l'Accès Anticipé",
+      "features": {
+        "unlimitedTemplates": "Modèles de CV illimités",
+        "aiSuggestions": "Suggestions alimentées par l'IA illimitées",
+        "atsOptimization": "Optimisation ATS illimitée",
+        "premiumFeatures": "Toutes les fonctionnalités premium",
+        "feedbackChannel": "Canal de retour direct",
+        "prioritySupport": "Support prioritaire",
+        "discount": "Remise à vie au lancement",
+        "lifetimeDiscount": "Remise à vie au lancement"
+      }
+    }
+  },
+  "faq": {
+    "title": "Questions",
+    "titleHighlight": "Fréquentes",
+    "subtitle": "Tout ce que vous devez savoir sur CVForge.",
+    "question1": {
+      "question": "Comment fonctionne le constructeur de CV IA ?",
+      "answer": "Notre IA analyse votre expérience, compétences et rôle cible pour générer des suggestions de contenu personnalisées. L'optimisation ATS garantit que votre CV utilise les bons mots-clés, formatage et structure pour passer à travers les systèmes de suivi des candidatures utilisés par les employeurs."
+    },
+    "question2": {
+      "question": "Puis-je adapter mon CV pour différentes offres d'emploi ?",
+      "answer": "Absolument ! Collez simplement n'importe quelle URL d'offre d'emploi, et notre système analysera les exigences et suggérera des modifications spécifiques pour mieux correspondre à ce rôle."
+    },
+    "question3": {
+      "question": "Les CV sont-ils compatibles ATS ?",
+      "answer": "Oui, tous nos modèles sont conçus pour passer à travers les systèmes de suivi des candidatures (ATS). Nous utilisons un formatage approprié, une optimisation des mots-clés et des sections standard que les systèmes ATS peuvent facilement analyser."
+    },
+    "question4": {
+      "question": "Vers quels formats de fichier puis-je exporter ?",
+      "answer": "Vous pouvez exporter votre CV en PDF, document Word ou texte brut. Nous offrons également différents formats régionaux pour correspondre aux standards locaux."
+    },
+    "question5": {
+      "question": "Mes données sont-elles sécurisées ?",
+      "answer": "Votre confidentialité et la sécurité de vos données sont nos priorités absolues. Toutes les données sont chiffrées en transit et au repos. Nous ne partageons jamais vos informations personnelles avec des tiers."
+    },
+    "question6": {
+      "question": "Puis-je annuler mon abonnement à tout moment ?",
+      "answer": "Oui, vous pouvez annuler votre abonnement à tout moment. Vous continuerez à avoir accès aux fonctionnalités Pro jusqu'à la fin de votre période de facturation."
+    },
+    "question7": {
+      "question": "Combien de CV puis-je créer ?",
+      "answer": "Les utilisateurs gratuits peuvent créer 1 CV. Les utilisateurs Pro obtiennent des CV illimités avec accès à tous les modèles et fonctionnalités."
+    }
+  },
+  "footer": {
+    "brand": "CVForge",
+    "company": "CVForge",
+    "description": "Créez des CV professionnels avec des outils alimentés par l'IA et des modèles personnalisables.",
+    "sections": {
+      "product": "Produit",
+      "legal": "Légal",
+      "support": "Support"
+    },
+    "product": {
+      "features": "Fonctionnalités",
+      "pricing": "Tarifs",
+      "templates": "Modèles"
+    },
+    "support": {
+      "contact": "Contact"
+    },
+    "legal": {
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions d'utilisation"
+    },
+    "copyright": "© 2024 CVForge. Tous droits réservés.",
+    "madeWith": "Fait avec ❤️ par l'équipe CVForge"
+  },
+  "earlyAccess": {
+    "email": "Email",
+    "emailPlaceholder": "Entrez votre adresse email",
+    "emailValidation": "Veuillez entrer une adresse email valide",
+    "emailRequired": "Email *",
+    "fullName": "Nom complet",
+    "fullNamePlaceholder": "Entrez votre nom complet",
+    "currentRole": "Poste actuel",
+    "rolePlaceholder": "ex. Ingénieur logiciel, Designer, etc.",
+    "additionalNotes": "Notes supplémentaires",
+    "notesPlaceholder": "Parlez-nous de votre expérience ou de ce que vous recherchez...",
+    "joinWaitlist": "Rejoindre la liste d'attente",
+    "joining": "Inscription...",
+    "successMessage": "Merci de nous avoir rejoint ! Nous vous préviendrons quand CVForge sera lancé.",
+    "errorMessage": "Quelque chose s'est mal passé. Veuillez réessayer."
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Avez-vous des questions ou des commentaires ? Nous aimerions avoir de vos nouvelles. Envoyez-nous un message et nous répondrons dès que possible.",
+    "getInTouch": "Entrer en Contact",
+    "formDescription": "Remplissez le formulaire ci-dessous et nous vous répondrons dans les 24 heures.",
+    "name": "Nom",
+    "namePlaceholder": "Votre nom complet",
+    "nameValidation": "Le nom doit contenir au moins 2 caractères",
+    "email": "Email",
+    "emailPlaceholder": "votre.email@exemple.com",
+    "emailValidation": "Veuillez entrer une adresse email valide",
+    "message": "Message",
+    "messagePlaceholder": "Parlez-nous de votre question, commentaire ou comment nous pouvons vous aider...",
+    "messageValidation": "Le message doit contenir au moins 10 caractères",
+    "sendMessage": "Envoyer le Message",
+    "sending": "Envoi...",
+    "successMessage": "Merci ! Votre message a été envoyé avec succès.",
+    "errorMessage": "Désolé, il y a eu une erreur lors de l'envoi de votre message. Veuillez réessayer.",
+    "reachOut": "Ou contactez-nous directement :"
+  },
+  "privacy": {
+    "title": "Politique de Confidentialité",
+    "lastUpdated": "Dernière mise à jour : {date}",
+    "introduction": "Cette Politique de Confidentialité décrit comment CVForge collecte, utilise et protège vos informations personnelles lorsque vous utilisez notre service.",
+    "informationCollection": "Informations que Nous Collectons",
+    "personalInfo": "Nous collectons les informations personnelles que vous nous fournissez directement, comme lorsque vous créez un compte, utilisez nos services ou nous contactez.",
+    "dataUsage": "Comment Nous Utilisons Vos Données",
+    "dataUsageDescription": "Nous utilisons vos informations pour fournir, maintenir et améliorer nos services, communiquer avec vous et respecter les obligations légales.",
+    "dataProtection": "Protection des Données",
+    "dataProtectionDescription": "Nous mettons en œuvre des mesures de sécurité appropriées pour protéger vos informations personnelles contre l'accès non autorisé, l'altération, la divulgation ou la destruction.",
+    "contact": "Contactez-nous",
+    "contactDescription": "Si vous avez des questions sur cette Politique de Confidentialité, veuillez nous contacter à fedi.abdouli01@gmail.com."
+  },
+  "terms": {
+    "title": "Conditions d'Utilisation",
+    "lastUpdated": "Dernière mise à jour : {date}",
+    "introduction": "Ces Conditions d'Utilisation régissent votre utilisation de CVForge et les services que nous fournissons.",
+    "acceptance": "Acceptation des Conditions",
+    "acceptanceDescription": "En accédant et en utilisant CVForge, vous acceptez et acceptez d'être lié par les termes et dispositions de cet accord.",
+    "serviceDescription": "Description du Service",
+    "serviceDescriptionText": "CVForge est un constructeur de CV alimenté par l'IA qui aide les utilisateurs à créer des CV et lettres de motivation professionnels.",
+    "userResponsibilities": "Responsabilités de l'Utilisateur",
+    "userResponsibilitiesText": "Vous êtes responsable de maintenir la confidentialité de votre compte et mot de passe et de restreindre l'accès à votre ordinateur.",
+    "limitation": "Limitation de Responsabilité",
+    "limitationText": "CVForge ne sera pas responsable de tout dommage indirect, accessoire, spécial, consécutif ou punitif.",
+    "contact": "Contactez-nous",
+    "contactDescription": "Si vous avez des questions sur ces Conditions d'Utilisation, veuillez nous contacter à fedi.abdouli01@gmail.com."
+  },
+
+  "admin": {
+    "title": "Tableau de bord administrateur",
+    "header": {
+      "title": "CVForge Admin",
+      "signOut": "Se déconnecter"
+    },
+    "navigation": {
+      "dashboard": "Tableau de bord",
+      "waitlist": "Liste d'attente",
+      "users": "Utilisateurs",
+      "contacts": "Contacts",
+      "stats": "Statistiques"
+    },
+    "dashboard": {
+      "title": "Tableau de Bord Admin",
+      "welcome": "Bienvenue dans le tableau de bord admin",
+      "stats": {
+        "totalUsers": "Total Utilisateurs",
+        "totalUsersDesc": "Utilisateurs enregistrés dans le système",
+        "waitlistSubmissions": "Soumissions Liste d'Attente",
+        "pendingApproval": "en attente d'approbation",
+        "contactMessages": "Messages de Contact",
+        "newMessages": "nouveaux messages",
+        "waitlistOverview": "Aperçu Liste d'Attente"
+      },
+      "quickActions": {
+        "title": "Actions Rapides",
+        "reviewWaitlist": "Examiner Liste d'Attente",
+        "reviewWaitlistDesc": "Gérer les soumissions en attente",
+        "manageUsers": "Gérer Utilisateurs",
+        "manageUsersDesc": "Voir et gérer les comptes utilisateurs",
+        "viewContacts": "Voir Contacts",
+        "viewContactsDesc": "Examiner les soumissions de formulaire de contact",
+        "handleContacts": "Gérer Contacts",
+        "handleContactsDesc": "Examiner et gérer les soumissions de contact"
+      },
+      "waitlist": {
+        "status": {
+          "pending": "En Attente",
+          "accepted": "Accepté",
+          "rejected": "Rejeté"
+        }
+      },
+      "contacts": {
+        "status": {
+          "new": "Nouveau",
+          "reviewed": "Examiné"
+        }
+      }
+    },
+    "waitlist": {
+      "title": "Gestion de la Liste d'Attente",
+      "status": {
+        "pending": "En Attente",
+        "accepted": "Accepté",
+        "rejected": "Rejeté"
+      },
+      "actions": {
+        "accept": "Accepter",
+        "reject": "Rejeter",
+        "viewDetails": "Voir Détails"
+      },
+      "dialogs": {
+        "accept": {
+          "title": "Accepter l'Entrée de Liste d'Attente",
+          "description": "Cela créera un compte utilisateur et enverra un email d'invitation à {email}.",
+          "password": "Mot de Passe Temporaire",
+          "passwordPlaceholder": "Entrez le mot de passe temporaire",
+          "createAccount": "Créer le Compte"
+        },
+        "reject": {
+          "title": "Rejeter l'Entrée de Liste d'Attente",
+          "description": "Veuillez fournir une raison pour rejeter cet utilisateur. Cette action ne peut pas être annulée.",
+          "reasonPlaceholder": "Entrez la raison du rejet..."
+        }
+      },
+      "rejectionReason": "Raison"
+    },
+    "search": {
+      "placeholder": "Rechercher par email ou nom..."
+    },
+    "contacts": {
+      "title": "Soumissions de Contact",
+      "status": {
+        "new": "Nouveau",
+        "reviewed": "Examiné"
+      },
+      "actions": {
+        "markReviewed": "Marquer comme Examiné",
+        "close": "Fermer",
+        "viewMessage": "Voir Message"
+      },
+      "filters": {
+        "all": "Tous",
+        "new": "Nouveau",
+        "reviewed": "Examiné"
+      },
+      "search": {
+        "placeholder": "Rechercher par email, nom, sujet ou message..."
+      }
+    },
+    "users": {
+      "title": "Gestion des Utilisateurs",
+      "stats": {
+        "totalUsers": "Total des Utilisateurs"
+      },
+      "table": {
+        "title": "Utilisateurs",
+        "created": "Créé",
+        "lastSignIn": "Dernière Connexion",
+        "never": "Jamais"
+      },
+      "actions": {
+        "invite": "Créer un Utilisateur",
+        "update": "Mettre à Jour"
+      },
+      "invite": {
+        "title": "Créer un Nouvel Utilisateur",
+        "sendInvite": "Créer un Utilisateur",
+        "emailPlaceholder": "utilisateur@exemple.com"
+      },
+      "create": {
+        "title": "Créer un Nouvel Utilisateur",
+        "createUser": "Créer l'Utilisateur",
+        "selectRole": "Sélectionner le rôle"
+      },
+      "update": {
+        "title": "Mettre à Jour le Rôle de l'Utilisateur",
+        "selectRole": "Sélectionner un rôle",
+        "updateRole": "Mettre à Jour le Rôle"
+      },
+      "roles": {
+        "admin": "Administrateur",
+        "user": "Utilisateur",
+        "noRole": "Aucun Rôle"
+      },
+      "errors": {
+        "fetchFailed": "Échec de la récupération des utilisateurs",
+        "emailRequired": "Veuillez saisir une adresse email",
+        "inviteFailed": "Échec de l'envoi de l'invitation",
+        "createFailed": "Échec de la création de l'utilisateur",
+        "roleRequired": "Veuillez sélectionner un rôle",
+        "passwordRequired": "Le mot de passe est requis",
+        "updateFailed": "Échec de la mise à jour de l'utilisateur"
+      },
+      "success": {
+        "inviteSent": "Invitation envoyée avec succès",
+        "userCreated": "Utilisateur créé avec succès",
+        "userUpdated": "Utilisateur mis à jour avec succès"
+      },
+      "pagination": {
+        "showing": "Affichage de {start} à {end} sur {total} utilisateurs",
+        "previous": "Précédent",
+        "next": "Suivant"
+      }
+    },
+    "common": {
+      "loading": "Chargement...",
+      "createdAt": "Créé le",
+      "updatedAt": "Mis à Jour le",
+      "processedBy": "Traité par",
+      "processedAt": "Traité le",
+      "email": "Email",
+      "fullName": "Nom Complet",
+      "role": "Rôle",
+      "status": "Statut",
+      "actions": "Actions",
+      "subject": "Sujet",
+      "message": "Message",
+      "notes": "Notes",
+      "lastSignIn": "Dernière Connexion",
+      "pagination": {
+        "previous": "Précédent",
+        "next": "Suivant",
+        "page": "Page {current} sur {total}"
+      }
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Se connecter à CVForge",
+      "subtitle": "Bon retour ! Veuillez vous connecter à votre compte.",
+      "email": "Adresse e-mail",
+      "emailPlaceholder": "Entrez votre adresse e-mail",
+      "password": "Mot de passe",
+      "passwordPlaceholder": "Entrez votre mot de passe",
+      "rememberMe": "Se souvenir de moi",
+      "forgotPassword": "Mot de passe oublié ?",
+      "signIn": "Se connecter",
+      "signingIn": "Connexion en cours...",
+      "signInWithGoogle": "Se connecter avec Google",
+      "signInWithGitHub": "Se connecter avec GitHub",
+      "continueWithGoogle": "Continuer avec Google",
+      "noAccount": "Vous n'avez pas de compte ?",
+      "signUp": "S'inscrire",
+      "orContinueWith": "Ou continuer avec",
+      "backToHome": "Retour à l'accueil"
+    },
+    "errors": {
+      "invalidCredentials": "E-mail ou mot de passe invalide",
+      "emailRequired": "L'e-mail est requis",
+      "passwordRequired": "Le mot de passe est requis",
+      "emailInvalid": "Veuillez entrer une adresse e-mail valide",
+      "passwordTooShort": "Le mot de passe doit contenir au moins 6 caractères",
+      "signInFailed": "Échec de la connexion. Veuillez réessayer.",
+      "networkError": "Erreur réseau. Veuillez vérifier votre connexion."
+    },
+    "success": {
+      "signInSuccess": "Connexion réussie !",
+      "redirecting": "Redirection..."
+    },
+    "resetPassword": {
+      "title": "Réinitialiser le mot de passe",
+      "subtitle": "Entrez votre adresse e-mail et nous vous enverrons un lien pour réinitialiser votre mot de passe.",
+      "email": "Adresse e-mail",
+      "emailPlaceholder": "Entrez votre adresse e-mail",
+      "sendResetLink": "Envoyer le lien de réinitialisation",
+      "sending": "Envoi...",
+      "backToLogin": "Retour à la connexion",
+      "emailSent": "Lien de réinitialisation envoyé avec succès !",
+      "emailSentTitle": "Vérifiez votre e-mail",
+      "emailSentDescription": "Nous avons envoyé un lien de réinitialisation du mot de passe à {email}. Veuillez vérifier votre boîte de réception et suivre les instructions.",
+      "sendAnother": "Envoyer un autre e-mail",
+      "confirmTitle": "Définir un nouveau mot de passe",
+      "confirmSubtitle": "Entrez votre nouveau mot de passe ci-dessous.",
+      "newPassword": "Nouveau mot de passe",
+      "confirmPassword": "Confirmer le mot de passe",
+      "passwordPlaceholder": "Entrez votre nouveau mot de passe",
+      "confirmPasswordPlaceholder": "Confirmez votre nouveau mot de passe",
+      "updatePassword": "Mettre à jour le mot de passe",
+      "updating": "Mise à jour...",
+      "passwordUpdated": "Mot de passe mis à jour avec succès !",
+      "invalidResetLink": "Lien de réinitialisation invalide ou expiré. Veuillez en demander un nouveau.",
+      "validatingSession": "Validation de la session de réinitialisation..."
+    }
+  }
+}

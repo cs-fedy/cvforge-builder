@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1754689953103,
+      "tag": "0000_bumpy_speed",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1754692974778,
+      "tag": "0001_abnormal_starfox",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1754698790599,
+      "tag": "0002_cooing_microbe",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1754701038377,
+      "tag": "0003_greedy_sentinels",
+      "breakpoints": true
+    }
+  ]
+}

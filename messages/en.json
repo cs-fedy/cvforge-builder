@@ -1,0 +1,613 @@
+{
+  "seo": {
+    "home": {
+      "title": "CVForge - Professional Resume Builder with AI",
+      "description": "Create professional resumes with AI assistance. Build, customize, and optimize your CV for any job application with CVForge's powerful resume builder.",
+      "keywords": "resume builder, CV maker, professional resume, job application, career tools, AI resume, resume templates, CV templates"
+    },
+    "contact": {
+      "title": "Contact Us - CVForge",
+      "description": "Get in touch with the CVForge team. We're here to help you with your resume building needs and answer any questions.",
+      "keywords": "contact, support, help, CVForge team, customer service"
+    },
+    "privacy": {
+      "title": "Privacy Policy - CVForge",
+      "description": "Learn how CVForge protects your personal information and data privacy when using our resume builder platform.",
+      "keywords": "privacy policy, data protection, personal information, GDPR, privacy rights"
+    },
+    "terms": {
+      "title": "Terms of Service - CVForge",
+      "description": "Read CVForge's terms of service and user agreement for our professional resume builder platform.",
+      "keywords": "terms of service, user agreement, legal terms, conditions of use"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "export": "Export",
+    "import": "Import",
+    "download": "Download",
+    "upload": "Upload",
+    "copy": "Copy",
+    "share": "Share",
+    "print": "Print",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "name": "Name",
+    "message": "Message",
+    "success": "Success",
+    "logout": "Logout",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Info",
+    "total": "Total"
+  },
+  "nav": {
+    "brand": "CVForge",
+    "features": "Features",
+    "howItWorks": "How it works",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "login": "Login",
+    "dashboard": "Dashboard",
+    "getEarlyAccess": "Get Early Access",
+    "mobileMenu": {
+      "toggle": "Toggle mobile menu"
+    }
+  },
+
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Manage your resumes and career documents",
+    "createNew": "Create New Resume",
+    "createNewDescription": "Start building your professional resume",
+    "recentCvs": "Recent Resumes",
+    "lastModified": "Last modified",
+    "edit": "Edit",
+    "createFirst": "Create Your First Resume",
+    "stats": {
+      "totalCvs": "Total CVs",
+      "drafts": "Drafts",
+      "published": "Published"
+    },
+    "actions": {
+      "edit": "Edit"
+    },
+    "quickActions": {
+      "createResume": "Create Resume",
+      "createResumeDesc": "Build a new resume from scratch",
+      "adaptToJob": "Adapt to Job",
+      "adaptToJobDesc": "Tailor your resume to a specific job",
+      "manageProfile": "Manage Profile",
+      "manageProfileDesc": "Update your personal information"
+    },
+    "status": {
+      "draft": "Draft",
+      "published": "Published"
+    },
+    "noCvs": {
+      "title": "No resumes yet",
+      "description": "Get started by creating your first resume"
+    }
+  },
+  "language": {
+    "switch": "Switch language",
+    "en": "English",
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "hero": {
+    "title": "Create Professional CVs with",
+    "titleHighlight": "AI-Powered Precision",
+    "subtitle": "Build stunning resumes that get you hired. Our AI-powered platform helps you create, customize, and optimize your CV for any job opportunity.",
+    "tryBuilder": "Try the Builder",
+    "getEarlyAccess": "Get Early Access"
+  },
+  "services": {
+    "title": "Everything You Need to",
+    "titleHighlight": "Succeed",
+    "subtitle": "Comprehensive tools to create, customize, and optimize your resume for any opportunity.",
+    "manualBuilder": {
+      "title": "Manual Builder",
+      "description": "Create your resume from scratch with our intuitive drag-and-drop builder."
+    },
+    "aiGenerate": {
+      "title": "Generate with AI",
+      "description": "Let AI craft your resume based on your experience and target role."
+    },
+    "onboarding": {
+      "title": "Smart Onboarding",
+      "description": "Quick setup process to gather your details and preferences."
+    },
+    "adaptJob": {
+      "title": "Adapt to Job URL",
+      "description": "Paste any job posting URL and get tailored resume suggestions."
+    },
+    "regionFormat": {
+      "title": "Region/Format Adapters",
+      "description": "Customize your resume for different countries and industries."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "description": "Manage all your resumes, track applications, and analytics."
+    }
+  },
+  "howItWorks": {
+    "title": "How It",
+    "titleHighlight": "Works",
+    "subtitle": "Get from zero to hired in three simple steps.",
+    "step1": {
+      "title": "Sign Up & Onboard",
+      "description": "Create your account and tell us about your experience and career goals.",
+      "number": "01"
+    },
+    "step2": {
+      "title": "Build & Customize",
+      "description": "Use our AI-powered builder or manual tools to craft your perfect resume.",
+      "number": "02"
+    },
+    "step3": {
+      "title": "Export & Apply",
+      "description": "Download your ATS-friendly resume and start landing interviews.",
+      "number": "03"
+    }
+  },
+  "waitlist": {
+    "title": "Ready to Get",
+    "titleHighlight": "Started",
+    "subtitle": "Join thousands of professionals who are already using CVForge to create stunning resumes. Be the first to access our AI-powered resume builder."
+  },
+  "testimonials": {
+    "title": "Loved by",
+    "titleHighlight": "Professionals",
+    "subtitle": "Join thousands of professionals who've transformed their careers with CVForge.",
+    "testimonial1": {
+      "name": "Sarah Chen",
+      "role": "Software Engineer",
+      "company": "Google",
+      "content": "CVForge helped me land my dream job at Google. The AI suggestions were spot-on and the ATS optimization really works!"
+    },
+    "testimonial2": {
+      "name": "Marcus Johnson",
+      "role": "Product Manager",
+      "company": "Microsoft",
+      "content": "The job URL adaptation feature is incredible. I could tailor my resume for each application in minutes."
+    },
+    "testimonial3": {
+      "name": "Emily Rodriguez",
+      "role": "UX Designer",
+      "company": "Airbnb",
+      "content": "Beautiful templates and intuitive interface. Finally, a resume builder that understands design!"
+    }
+  },
+  "pricing": {
+    "title": "Choose Your",
+    "titleHighlight": "Plan",
+    "subtitle": "Choose the plan that fits your career goals. Start free, upgrade when you need more.",
+    "mostPopular": "Most Popular",
+    "earlyAccess": {
+      "name": "Early Access",
+      "price": "Free",
+      "period": "during beta",
+      "description": "Full access for testing before official launch",
+      "cta": "Join Early Access",
+      "features": {
+        "unlimitedTemplates": "Unlimited resume templates",
+        "aiSuggestions": "Unlimited AI-powered suggestions",
+        "atsOptimization": "Unlimited ATS optimization",
+        "premiumFeatures": "All premium features",
+        "feedbackChannel": "Direct feedback channel",
+        "prioritySupport": "Priority support",
+        "discount": "Lifetime discount on launch",
+        "lifetimeDiscount": "Lifetime discount on launch"
+      }
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked",
+    "titleHighlight": "Questions",
+    "subtitle": "Everything you need to know about CVForge.",
+    "question1": {
+      "question": "How does the AI resume builder work?",
+      "answer": "Our AI analyzes your experience, skills, and target role to generate tailored content suggestions. ATS optimization ensures your resume uses the right keywords, formatting, and structure to pass through Applicant Tracking Systems used by employers."
+    },
+    "question2": {
+      "question": "Can I adapt my resume for different job postings?",
+      "answer": "Absolutely! Just paste any job posting URL, and our system will analyze the requirements and suggest specific modifications to better match that role."
+    },
+    "question3": {
+      "question": "Are the resumes ATS-friendly?",
+      "answer": "Yes, all our templates are designed to pass through Applicant Tracking Systems (ATS). We use proper formatting, keywords optimization, and standard sections that ATS systems can easily parse."
+    },
+    "question4": {
+      "question": "What file formats can I export to?",
+      "answer": "You can export your resume as PDF, Word document, or plain text. We also offer different regional formats to match local standards."
+    },
+    "question5": {
+      "question": "Is my data secure?",
+      "answer": "Your privacy and data security are our top priorities. All data is encrypted in transit and at rest. We never share your personal information with third parties."
+    },
+    "question6": {
+      "question": "Can I cancel my subscription anytime?",
+      "answer": "Yes, you can cancel your subscription at any time. You'll continue to have access to Pro features until the end of your billing period."
+    },
+    "question7": {
+      "question": "How many resumes can I create?",
+      "answer": "Free users can create 1 resume. Pro users get unlimited resumes with access to all templates and features."
+    }
+  },
+  "footer": {
+    "brand": "CVForge",
+    "company": "CVForge",
+    "description": "Create professional resumes with AI-powered tools and customizable templates.",
+    "sections": {
+      "product": "Product",
+      "legal": "Legal",
+      "support": "Support"
+    },
+    "product": {
+      "features": "Features",
+      "pricing": "Pricing",
+      "templates": "Templates"
+    },
+    "support": {
+      "contact": "Contact"
+    },
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "copyright": "© 2024 CVForge. All rights reserved.",
+    "madeWith": "Made with ❤️ by CVForge Team"
+  },
+  "earlyAccess": {
+    "email": "Email",
+    "emailPlaceholder": "Enter your email address",
+    "emailValidation": "Please enter a valid email address",
+    "emailRequired": "Email *",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter your full name",
+    "currentRole": "Current Role",
+    "rolePlaceholder": "e.g. Software Engineer, Designer, etc.",
+    "additionalNotes": "Additional Notes",
+    "notesPlaceholder": "Tell us about your experience or what you're looking for...",
+    "joinWaitlist": "Join Waitlist",
+    "joining": "Joining...",
+    "successMessage": "Thanks for joining! We'll notify you when CVForge launches.",
+    "errorMessage": "Something went wrong. Please try again."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Have questions or feedback? We'd love to hear from you. Send us a message and we'll respond as soon as possible.",
+    "getInTouch": "Get in Touch",
+    "formDescription": "Fill out the form below and we'll get back to you within 24 hours.",
+    "name": "Name",
+    "namePlaceholder": "Your full name",
+    "nameValidation": "Name must be at least 2 characters long",
+    "email": "Email",
+    "emailPlaceholder": "your.email@example.com",
+    "emailValidation": "Please enter a valid email address",
+    "message": "Message",
+    "messagePlaceholder": "Tell us about your question, feedback, or how we can help you...",
+    "messageValidation": "Message must be at least 10 characters long",
+    "sendMessage": "Send Message",
+    "sending": "Sending...",
+    "successMessage": "Thank you! Your message has been sent successfully.",
+    "errorMessage": "Sorry, there was an error sending your message. Please try again.",
+    "reachOut": "Or reach out to us directly:"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: {date}",
+    "introduction": "This Privacy Policy describes how CVForge collects, uses, and protects your personal information when you use our service.",
+    "informationCollection": "Information We Collect",
+    "personalInfo": "We collect personal information that you provide to us directly, such as when you create an account, use our services, or contact us.",
+    "dataUsage": "How We Use Your Data",
+    "dataUsageDescription": "We use your information to provide, maintain, and improve our services, communicate with you, and comply with legal obligations.",
+    "dataProtection": "Data Protection",
+    "dataProtectionDescription": "We implement appropriate security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.",
+    "contact": "Contact Us",
+    "contactDescription": "If you have any questions about this Privacy Policy, please contact us at fedi.abdouli01@gmail.com."
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: {date}",
+    "introduction": "These Terms of Service govern your use of CVForge and the services we provide.",
+    "acceptance": "Acceptance of Terms",
+    "acceptanceDescription": "By accessing and using CVForge, you accept and agree to be bound by the terms and provision of this agreement.",
+    "serviceDescription": "Service Description",
+    "serviceDescriptionText": "CVForge is an AI-powered resume builder that helps users create professional resumes and cover letters.",
+    "userResponsibilities": "User Responsibilities",
+    "userResponsibilitiesText": "You are responsible for maintaining the confidentiality of your account and password and for restricting access to your computer.",
+    "limitation": "Limitation of Liability",
+    "limitationText": "CVForge shall not be liable for any indirect, incidental, special, consequential, or punitive damages.",
+    "contact": "Contact Us",
+    "contactDescription": "If you have any questions about these Terms of Service, please contact us at fedi.abdouli01@gmail.com."
+  },
+
+  "admin": {
+    "title": "Admin Dashboard",
+    "header": {
+      "title": "CVForge Admin",
+      "signOut": "Sign Out"
+    },
+    "navigation": {
+      "dashboard": "Dashboard",
+      "waitlist": "Waitlist",
+      "users": "Users",
+      "contacts": "Contacts",
+      "stats": "Statistics"
+    },
+    "dashboard": {
+      "title": "Admin Dashboard",
+      "welcome": "Welcome to the admin dashboard",
+      "stats": {
+        "totalUsers": "Total Users",
+        "totalUsersDesc": "Registered users in the system",
+        "waitlistSubmissions": "Waitlist Submissions",
+        "pendingApproval": "pending approval",
+        "contactMessages": "Contact Messages",
+        "newMessages": "new messages",
+        "waitlistOverview": "Waitlist Overview"
+      },
+      "quickActions": {
+        "title": "Quick Actions",
+        "reviewWaitlist": "Review Waitlist",
+        "reviewWaitlistDesc": "Manage pending waitlist submissions",
+        "manageUsers": "Manage Users",
+        "manageUsersDesc": "View and manage user accounts",
+        "viewContacts": "View Contacts",
+        "viewContactsDesc": "Review contact form submissions",
+        "handleContacts": "Handle Contacts",
+        "handleContactsDesc": "Review and manage contact submissions"
+      },
+      "waitlist": {
+        "status": {
+          "pending": "Pending",
+          "accepted": "Accepted",
+          "rejected": "Rejected"
+        }
+      },
+      "contacts": {
+        "status": {
+          "new": "New",
+          "reviewed": "Reviewed"
+        }
+      }
+    },
+    "waitlist": {
+      "title": "Waitlist Management",
+      "status": {
+        "pending": "Pending",
+        "accepted": "Accepted",
+        "rejected": "Rejected"
+      },
+      "actions": {
+        "accept": "Accept",
+        "reject": "Reject",
+        "viewDetails": "View Details"
+      },
+      "dialogs": {
+        "accept": {
+          "title": "Accept Waitlist Entry",
+          "description": "This will create a user account and send an invitation email to {email}.",
+          "password": "Temporary Password",
+          "passwordPlaceholder": "Enter temporary password",
+          "createAccount": "Create Account"
+        },
+        "reject": {
+          "title": "Reject Waitlist Entry",
+          "description": "Please provide a reason for rejecting this user. This action cannot be undone.",
+          "reasonPlaceholder": "Enter rejection reason..."
+        }
+      },
+      "rejectionReason": "Reason"
+    },
+    "search": {
+      "placeholder": "Search by email or name..."
+    },
+    "contacts": {
+      "title": "Contact Submissions",
+      "status": {
+        "new": "New",
+        "reviewed": "Reviewed",
+        "closed": "Closed"
+      },
+      "actions": {
+        "markReviewed": "Mark as Reviewed",
+        "close": "Close",
+        "viewMessage": "View Message"
+      },
+      "filters": {
+        "all": "All",
+        "new": "New",
+        "reviewed": "Reviewed",
+        "closed": "Closed"
+      },
+      "search": {
+        "placeholder": "Search by email, name, subject, or message..."
+      }
+    },
+    "users": {
+      "title": "User Management",
+      "stats": {
+        "totalUsers": "Total Users"
+      },
+      "table": {
+        "title": "Users",
+        "created": "Created",
+        "lastSignIn": "Last Sign In",
+        "never": "Never"
+      },
+      "actions": {
+        "invite": "Create User",
+        "update": "Update",
+        "delete": "Delete"
+      },
+      "invite": {
+        "title": "Create New User",
+        "sendInvite": "Create User",
+        "emailPlaceholder": "user@example.com"
+      },
+      "create": {
+        "title": "Create New User",
+        "createUser": "Create User",
+        "selectRole": "Select role"
+      },
+      "update": {
+        "title": "Update User Role",
+        "selectRole": "Select a role",
+        "updateRole": "Update Role"
+      },
+      "delete": {
+        "title": "Delete User",
+        "description": "Are you sure you want to delete the user {email}? This action cannot be undone.",
+        "confirm": "Delete User",
+        "deleting": "Deleting..."
+      },
+      "roles": {
+        "admin": "Admin",
+        "user": "User",
+        "noRole": "No Role"
+      },
+      "errors": {
+        "fetchFailed": "Failed to fetch users",
+        "emailRequired": "Please enter an email address",
+        "inviteFailed": "Failed to send invitation",
+        "createFailed": "Failed to create user",
+        "updateFailed": "Failed to update user",
+        "deleteFailed": "Failed to delete user",
+        "cannotDeleteSelf": "You cannot delete your own account",
+        "passwordRequired": "Password is required",
+        "roleRequired": "Please select a role"
+      },
+      "success": {
+        "inviteSent": "Invitation sent successfully",
+        "userCreated": "User created successfully",
+        "userUpdated": "User updated successfully",
+        "userDeleted": "User deleted successfully"
+      },
+      "search": {
+        "placeholder": "Search by email..."
+      },
+      "filter": {
+        "allRoles": "All Roles"
+      },
+      "results": {
+        "showing": "Showing",
+        "of": "of",
+        "users": "users"
+      },
+      "pagination": {
+        "showing": "Showing {start} to {end} of {total} users",
+        "previous": "Previous",
+        "next": "Next",
+        "show": "Show",
+        "perPage": "per page"
+      }
+    },
+    "common": {
+      "loading": "Loading...",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At",
+      "processedBy": "Processed By",
+      "processedAt": "Processed At",
+      "email": "Email",
+      "fullName": "Full Name",
+      "role": "Role",
+      "status": "Status",
+      "actions": "Actions",
+      "subject": "Subject",
+      "message": "Message",
+      "notes": "Notes",
+      "password": "Password",
+      "lastSignIn": "Last Sign In",
+      "pagination": {
+        "previous": "Previous",
+        "next": "Next",
+        "page": "Page {current} of {total}"
+      }
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Sign In to CVForge",
+      "subtitle": "Welcome back! Please sign in to your account.",
+      "email": "Email Address",
+      "emailPlaceholder": "Enter your email address",
+      "password": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot your password?",
+      "signIn": "Sign In",
+      "signingIn": "Signing In...",
+      "signInWithGoogle": "Sign in with Google",
+      "signInWithGitHub": "Sign in with GitHub",
+      "continueWithGoogle": "Continue with Google",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up",
+      "orContinueWith": "Or continue with",
+      "backToHome": "Back to Home"
+    },
+    "errors": {
+      "invalidCredentials": "Invalid email or password",
+      "emailRequired": "Email is required",
+      "passwordRequired": "Password is required",
+      "emailInvalid": "Please enter a valid email address",
+      "passwordTooShort": "Password must be at least 6 characters",
+      "passwordsDoNotMatch": "Passwords do not match",
+      "signInFailed": "Sign in failed. Please try again.",
+      "resetPasswordFailed": "Failed to send reset email. Please try again.",
+      "passwordUpdateFailed": "Failed to update password. Please try again.",
+      "networkError": "Network error. Please check your connection."
+    },
+    "success": {
+      "signInSuccess": "Successfully signed in!",
+      "redirecting": "Redirecting..."
+    },
+    "resetPassword": {
+      "title": "Reset Password",
+      "subtitle": "Enter your email address and we'll send you a link to reset your password.",
+      "email": "Email Address",
+      "emailPlaceholder": "Enter your email address",
+      "sendResetLink": "Send Reset Link",
+      "sending": "Sending...",
+      "backToLogin": "Back to Login",
+      "emailSent": "Reset link sent successfully!",
+      "emailSentTitle": "Check Your Email",
+      "emailSentDescription": "We've sent a password reset link to {email}. Please check your inbox and follow the instructions.",
+      "sendAnother": "Send Another Email",
+      "confirmTitle": "Set New Password",
+      "confirmSubtitle": "Enter your new password below.",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm Password",
+      "passwordPlaceholder": "Enter your new password",
+      "confirmPasswordPlaceholder": "Confirm your new password",
+      "updatePassword": "Update Password",
+      "updating": "Updating...",
+      "passwordUpdated": "Password updated successfully!",
+      "invalidResetLink": "Invalid or expired reset link. Please request a new one.",
+      "validatingSession": "Validating reset session..."
+    }
+  }
+}
